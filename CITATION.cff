@@ -26,3 +26,18 @@ abstract: >-
   preparation. The implemented Flask/RAG path retrieves architecture evidence,
   constructs a constrained prompt, and requests draft review material from an
   external LLM service. Decision acceptance remains a human activity.
+preferred-citation:
+  type: conference-paper
+  authors:
+  - family-names: Oliveira
+    given-names: Vanusa Rodrigues de
+  - family-names: Siqueira
+    given-names: Bento Rafael
+  - family-names: Silva
+    given-names: Samira Santos da
+  title: 'ArcAssist-Web Bot: A Prototype Instantiation for Evidence-Grounded Architectural
+    Decision Support'
+  collection-title: Workshop on Bots in Software Engineering (WBOTS)
+  year: 2026
+  url: https://sol.sbc.org.br/index.php/wbots/article/view/46029
+  doi: 10.5753/wbots.2026.32932
